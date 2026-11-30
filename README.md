@@ -78,4 +78,37 @@ I enjoy turning ideas and designs into functional websites, exploring modern web
 
 
 ## Portfolio:  https://personal-portfolio-saroar.netlify.app/
- 
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<h2 align="left">🚀 Featured Projects</h2>
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://build-log.netlify.app/" target="_blank">
+        <img src="https://raw.githubusercontent.com/Saroar-Islam/BuildLog/main/build-logProjectView.jpeg" alt="BuildLog Preview" width="100%"/>
+      </a>
+      <h3>BuildLog</h3>
+      <a href="https://build-log.netlify.app/" target="_blank">Live Demo ↗</a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://gearguardz.netlify.app/" target="_blank">
+        <img src="https://raw.githubusercontent.com/Saroar-Islam/GearGuard/main/gearguardProjectView.jpeg" alt="GearGuard Preview" width="100%"/>
+      </a>
+      <h3>GearGuard</h3>
+      <a href="https://gearguardz.netlify.app/" target="_blank">Live Demo ↗</a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://nexcentco.netlify.app/" target="_blank">
+        <img src="https://raw.githubusercontent.com/Saroar-Islam/Nexcent/main/nexcentProjectView.jpeg" alt="Nexcent Preview" width="100%"/>
+      </a>
+      <h3>Nexcent</h3>
+      <a href="https://nexcentco.netlify.app/" target="_blank">Live Demo ↗</a>
+    </td>
+  </tr>
+</table>
